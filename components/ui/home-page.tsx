@@ -24,10 +24,10 @@ import TestimonialCarousel from "@/components/ui/testimonial-carousel";
 import { CREDENTIAL_LOGOS } from "@/lib/credential-logos";
 
 const TRUST_BADGES = [
-  { label: "DCA Licensed", logo: CREDENTIAL_LOGOS.dca },
-  { label: "SBE Approved", logo: CREDENTIAL_LOGOS.sbe },
-  { label: "OSHA Certified", logo: CREDENTIAL_LOGOS.osha },
-  { label: "Fully Insured", logo: null },
+  "DCA Licensed",
+  "SBE Approved",
+  "OSHA Certified",
+  "Fully Insured",
 ];
 
 const HERO_HIGHLIGHTS = [
@@ -299,24 +299,13 @@ export default function HomePage() {
 
           <ul
             data-reveal="children"
-            className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3"
+            className="mt-10 flex flex-wrap gap-x-8 gap-y-3"
           >
-            {TRUST_BADGES.map(({ label, logo }) => (
+            {TRUST_BADGES.map((label) => (
               <li
                 key={label}
-                className="flex items-center gap-2 text-xs font-bold tracking-[0.1em] text-white/70 uppercase"
+                className="text-xs font-bold tracking-[0.1em] text-white/70 uppercase"
               >
-                {logo ? (
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center bg-white p-0.5">
-                    <Image
-                      src={logo}
-                      alt=""
-                      width={24}
-                      height={24}
-                      className="h-full w-full object-contain"
-                    />
-                  </span>
-                ) : null}
                 {label}
               </li>
             ))}
@@ -395,18 +384,18 @@ export default function HomePage() {
                 className="flex h-full gap-6 border border-mvcb-line border-b-0 p-6 last:border-b md:p-8"
               >
                 {logo ? (
-                  <span className="flex h-14 w-14 shrink-0 items-center justify-center border border-mvcb-line bg-background p-2">
+                  <span className="flex h-16 w-16 shrink-0 items-center justify-center border border-mvcb-line bg-background p-1.5">
                     <Image
                       src={logo}
                       alt=""
-                      width={56}
-                      height={56}
+                      width={64}
+                      height={64}
                       className="h-full w-full object-contain"
                     />
                   </span>
                 ) : (
-                  <span className="flex h-14 w-14 shrink-0 items-center justify-center bg-mvcb-orange">
-                    <Icon className="h-6 w-6 text-white" aria-hidden="true" />
+                  <span className="flex h-16 w-16 shrink-0 items-center justify-center bg-mvcb-orange">
+                    <Icon className="h-7 w-7 text-white" aria-hidden="true" />
                   </span>
                 )}
                 <div>
