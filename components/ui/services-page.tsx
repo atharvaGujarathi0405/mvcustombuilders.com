@@ -22,8 +22,8 @@ const CATEGORIES = ["All", "Structural", "Interior", "Exterior"] as const;
 
 const SORTS = {
   featured: "Featured",
-  "name-asc": "Name (A–Z)",
-  "name-desc": "Name (Z–A)",
+  "name-asc": "Name (A to Z)",
+  "name-desc": "Name (Z to A)",
   category: "Category",
 } as const;
 
