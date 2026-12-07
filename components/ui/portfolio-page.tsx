@@ -40,8 +40,8 @@ const CATEGORIES = [
 
 const SORTS = {
   featured: "Featured",
-  "name-asc": "Name (A to Z)",
-  "name-desc": "Name (Z to A)",
+  "name-asc": "Name (A–Z)",
+  "name-desc": "Name (Z–A)",
   category: "Category",
 } as const;
 

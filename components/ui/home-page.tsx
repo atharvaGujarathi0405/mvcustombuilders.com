@@ -291,7 +291,7 @@ export default function HomePage() {
         </div>
 
         <div className={`relative w-full ${CONTAINER} pt-32 pb-0 md:pt-40`}>
-          <Eyebrow tone="dark">Serving NJ since 2022</Eyebrow>
+          <Eyebrow tone="dark">Serving NJ - Since 2022</Eyebrow>
           <h1
             data-reveal="text"
             className="mt-6 max-w-4xl text-4xl leading-[0.95] font-extrabold tracking-[-0.03em] text-white uppercase sm:text-6xl md:text-7xl"
